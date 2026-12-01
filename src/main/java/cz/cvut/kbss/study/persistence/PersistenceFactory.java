@@ -31,8 +31,8 @@ import static cz.cvut.kbss.study.util.ConfigParam.REPOSITORY_URL;
 @Configuration
 public class PersistenceFactory {
 
-    private static final String USERNAME_PROPERTY = "username";
-    private static final String PASSWORD_PROPERTY = "password";
+    public static final String USERNAME_PROPERTY = "username";
+    public static final String PASSWORD_PROPERTY = "password";
 
     private static final Map<String, String> DEFAULT_PARAMS = initParams();
 

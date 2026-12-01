@@ -5,6 +5,7 @@ import cz.cvut.kbss.study.util.Constants;
 import cz.cvut.kbss.study.util.Utils;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
+import org.springframework.beans.factory.annotation.Qualifier;
 import org.springframework.http.HttpEntity;
 import org.springframework.http.HttpHeaders;
 import org.springframework.http.HttpMethod;
@@ -27,7 +28,7 @@ public class RemoteDataLoader implements DataLoader {
 
     private final RestTemplate restTemplate;
 
-    public RemoteDataLoader(RestTemplate restTemplate) {
+    public RemoteDataLoader( @Qualifier("db-server") RestTemplate restTemplate) {
         this.restTemplate = restTemplate;
     }
 
